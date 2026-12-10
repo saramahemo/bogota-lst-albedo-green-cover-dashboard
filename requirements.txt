@@ -6,3 +6,4 @@ earthengine-api
 pandas
 numpy
 altair
+scipy
