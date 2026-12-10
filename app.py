@@ -1020,7 +1020,7 @@ def render_comparativa(df_lst, pairs, max_cloud):
 # =====================================================================
 st.set_page_config(page_title="LST, Albedo y Coberturas · Bogotá", layout="wide")
 st.markdown(FONT_CSS, unsafe_allow_html=True)
-st.title("¿De que manera de comporta la temperatura en las diferentes coberturas de Bogotá?")
+st.title("En relación a lo "verde" ¿De que manera de comporta la temperatura de la superficie y el albedo en Bogotá?")
 st.caption(
     "Landsat 8 y 9, Collection 2 Level 2 · AlphaEarth · Google Earth Engine · Comparativa por UPZ"
 )
